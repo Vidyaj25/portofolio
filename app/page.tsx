@@ -6,7 +6,7 @@ import { Button } from "../components/ui/button";
 import { Github, Linkedin } from "lucide-react";
 
 const socialLinks = [
-  { name: "GitHub", url: "https://github.com/sivatarak", icon: Github },
+  { name: "GitHub", url: "https://github.com/Vidyaj25", icon: Github },
   { name: "LinkedIn", url: "https://www.linkedin.com/in/jalappa-gari-vidyalakshmi-426a8533b", icon: Linkedin },
 ];
 
@@ -135,7 +135,7 @@ export default function Portfolio() {
         </div>
 
         <a
-          href="mailto:sivatarak264@gmail.com"
+          href="mailto:vidyalakshmi2555@gmail.com"
           className="inline-block mt-2 px-8 py-3 bg-gradient-to-r from-blue-600 to-purple-500 text-white text-lg font-semibold rounded-full shadow-lg hover:scale-105 transition-transform"
         >
           Hire Me
